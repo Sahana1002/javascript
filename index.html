@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Interactive Web Project</h1>
+
+<!-- 🔹 Show/Hide Section -->
+<button onclick="toggleContent()">Show/Hide Content</button>
+<p id="hiddenText">Hello! This is hidden content 🎉</p>
+
+<!-- 🔹 Image Slider -->
+<div class="slider">
+    <img id="sliderImage" src="images/img1.jpg" width="300">
+    <br>
+    <button onclick="prevImage()">Prev</button>
+    <button onclick="nextImage()">Next</button>
+</div>
+
+<!-- 🔹 To-Do List -->
+<h2>To-Do List</h2>
+<input type="text" id="taskInput" placeholder="Enter task">
+<button onclick="addTask()">Add</button>
+<ul id="taskList"></ul>
+
+<!-- 🔹 Contact Form -->
+<h2>Contact Form</h2>
+<form onsubmit="return validateForm()">
+    <input type="text" id="name" placeholder="Name"><br>
+    <input type="email" id="email" placeholder="Email"><br>
+    <textarea id="message" placeholder="Message"></textarea><br>
+    <button type="submit">Submit</button>
+</form>
+
+<!-- 🔹 Dark Mode Toggle -->
+<button onclick="toggleMode()">Toggle Dark Mode</button>
+
+<script src="script.js"></script> <!-- ✅ External JS linked -->
+</body>
+</html>
